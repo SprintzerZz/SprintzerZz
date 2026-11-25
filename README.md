@@ -39,6 +39,10 @@
   <img src="https://skillicons.dev/icons?i=javascript,html,css" height="20" alt="JavaScript, HTML, CSS" />
   <br />用于在 ChatGPT 网页侧栏中批量选择、归档、移动、导出和删除对话的 Chrome / Edge 扩展。
 
+- <a href="https://github.com/SprintzerZz/file-download-route">file-download-route</a>&nbsp;
+  <img src="https://skillicons.dev/icons?i=javascript,nodejs,html,css" height="20" alt="JavaScript, Node.js, HTML, CSS" />
+  <br />按文件后缀、来源域名与文件名关键字将下载自动归类到任意盘符目录的 Chrome / Edge 扩展（支持 NTFS 目录联接直落，避免浏览器显示「已删除」）。
+
 ### 📦 Personal Projects
 
 - <a href="https://github.com/SprintzerZz/wechat-schedule-bell">微信日程铃</a>&nbsp;
