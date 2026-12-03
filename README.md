@@ -52,6 +52,10 @@
 
 ### 📦 Personal Projects
 
+- <a href="https://github.com/SprintzerZz/BlueSnap">BlueSnap</a>&nbsp;
+  <img src="https://skillicons.dev/icons?i=python,qt,windows" height="20" alt="Python, Qt, Windows" />
+  <br />Windows 11 极速蓝牙托盘快捷浮窗，支持双栈毫秒级扫描、Core Audio KS 一键秒连、四层融合电量监控（含任务栏动态圆环数字图标）以及华为 / Bose / 索尼 / 苹果 / 三星等主流 TWS 耳机分耳电量与一键降噪控制。
+
 - <a href="https://github.com/SprintzerZz/wechat-schedule-bell">微信日程铃</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=cloudflare,js,html,css" height="20" alt="Cloudflare, JavaScript, HTML, CSS" />
   <br />运行在 Cloudflare Workers 的日程提醒工具，支持周期安排、每日汇总及企业微信群机器人、Server酱和 PushDeer 推送。
