@@ -39,6 +39,13 @@
   <img src="https://skillicons.dev/icons?i=javascript,html,css" height="20" alt="JavaScript, HTML, CSS" />
   <br />用于在 ChatGPT 网页侧栏中批量选择、归档、移动、导出和删除对话的 Chrome / Edge 扩展。
 
+- <a href="https://github.com/SprintzerZz/gpt-diagram-export">gpt-diagram-export</a>&nbsp;
+  <img src="https://skillicons.dev/icons?i=javascript,html,css" height="20" alt="JavaScript, HTML, CSS" />
+  <a href="https://github.com/SprintzerZz/gpt-diagram-export/releases">
+    <img src="https://img.shields.io/github/v/release/SprintzerZz/gpt-diagram-export?label=Release&style=flat&logo=github" />
+  </a>
+  <br />在 ChatGPT 网页本地将 SVG 图表高清转为 PNG / JPG / WebP / SVG / Base64 的 Chrome / Edge 扩展，支持实时预览、通用剪贴板复制与零网络请求下载。
+
 - <a href="https://github.com/SprintzerZz/file-download-route">file-download-route</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=javascript,nodejs,html,css" height="20" alt="JavaScript, Node.js, HTML, CSS" />
   <br />按文件后缀、来源域名与文件名关键字将下载自动归类到任意盘符目录的 Chrome / Edge 扩展（支持 NTFS 目录联接直落，避免浏览器显示「已删除」）。
