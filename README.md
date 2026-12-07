@@ -52,6 +52,14 @@
 
 ### 📦 Personal Projects
 
+- <a href="https://github.com/SprintzerZz/mireo">Mireo</a>&nbsp;
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flutter,postgres,redis,docker" height="20" alt="Python, FastAPI, Flutter, PostgreSQL, Redis, Docker" />
+  <br />跨应用多智能体（Multi-Agent）个人助手平台，提供「端云协同版」与「手机纯离线本地版（本地接入零剪枝 Qwen4-35B-A3B 256E-Q2-PV）」双形态；基于 FastAPI + LangGraph DAG + 动态热插拔 MCP + 四层实体记忆 + SentinelGate + Flutter / Android 原生桥接构建，支持经 OAuth2 PKCE、只读 Open API 与签名 Webhook 联动 anyujia 执行四维租房合同风险核验。
+
+- <a href="https://github.com/SprintzerZz/anyujia">anyujia</a>&nbsp;
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,mysql,vue,docker" height="20" alt="Java, Spring, Kafka, Redis, MySQL, Vue, Docker" />
+  <br />基于 box-im 二次开发的高并发租房即时通讯平台（Spring Boot 3 + Netty + Kafka + Redis Lua + Vue3 + uni-app），覆盖消息写前暂存批量落库、Delivery ACK、已读游标与群回执防抖、租房看房签约闭环，以及面向外部 AI Agent（如 Mireo）的 OAuth2 PKCE + 四维脱敏证据包开放平台。
+
 - <a href="https://github.com/SprintzerZz/BlueSnap">BlueSnap</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=python,qt,windows" height="20" alt="Python, Qt, Windows" />
   <br />Windows 11 极速蓝牙托盘快捷浮窗，支持双栈毫秒级扫描、Core Audio KS 一键秒连、四层融合电量监控（含任务栏动态圆环数字图标）以及华为 / Bose / 索尼 / 苹果 / 三星等主流 TWS 耳机分耳电量与一键降噪控制。
@@ -63,8 +71,4 @@
 - <a href="https://github.com/SprintzerZz/Blog2Anki">Blog2Anki</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=python,streamlit" height="20" alt="Python, Streamlit" />
   <br />将技术博客文章解析为结构化内容，并生成可预览、可编辑、可导出的 Anki 卡片。
-
-- <a href="https://github.com/SprintzerZz/anyujia">anyujia</a>&nbsp;
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,rabbitmq,docker" height="20" alt="Java, Spring, MySQL, Redis, RabbitMQ, Docker" />
-  <br />基于 Spring Cloud Alibaba 构建的租房平台后端，覆盖房源、即时聊天、优惠券、文件存储和法律风险评估。
 
