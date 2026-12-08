@@ -38,7 +38,7 @@
 - <a href="https://github.com/SprintzerZz/gpt-batch-manager">gpt-batch-manager</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=javascript,html,css" height="20" alt="JavaScript, HTML, CSS" />
   <a href="https://github.com/SprintzerZz/gpt-batch-manager/releases">
-    <img src="https://img.shields.io/github/v/release/SprintzerZz/gpt-batch-managerrt?label=Release&style=flat&logo=github" />
+    <img src="https://img.shields.io/github/v/release/SprintzerZz/gpt-batch-manager?label=Release&style=flat&logo=github" />
   </a>
   <br />用于在 ChatGPT 网页侧栏中批量选择、归档、移动、导出和删除对话的 Chrome / Edge 扩展。
 
