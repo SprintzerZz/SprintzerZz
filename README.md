@@ -64,8 +64,11 @@
   <br />基于 box-im 二次开发的高并发租房即时通讯平台（Spring Boot 3 + Netty + Kafka + Redis Lua + Vue3 + uni-app），覆盖消息写前暂存批量落库、Delivery ACK、已读游标与群回执防抖、租房看房签约闭环，以及面向外部 AI Agent（如 Mireo）的 OAuth2 PKCE + 四维脱敏证据包开放平台。
 
 - <a href="https://github.com/SprintzerZz/BlueSnap">BlueSnap</a>&nbsp;
-  <img src="https://skillicons.dev/icons?i=python,qt,windows" height="20" alt="Python, Qt, Windows" />
-  <br />Windows 11 极速蓝牙托盘快捷浮窗，支持双栈毫秒级扫描、Core Audio KS 一键秒连、四层融合电量监控（含任务栏动态圆环数字图标）以及华为 / Bose / 索尼 / 苹果 / 三星等主流 TWS 耳机分耳电量与一键降噪控制。
+  <img src="https://skillicons.dev/icons?i=rust,tauri,windows" height="20" alt="Rust, Tauri, Windows" />
+  <a href="https://github.com/SprintzerZz/BlueSnap/releases">
+    <img src="https://img.shields.io/github/v/release/SprintzerZz/BlueSnap?label=Release&style=flat&logo=github" />
+  </a>
+  <br />基于 Rust + Tauri 2 重构的 Windows 10/11 极速蓝牙托盘快捷浮窗（约 2 MB 单文件便携版），采用 Arke 风格双栏工作区与 10 色主题强调色，支持双栈毫秒级扫描、Core Audio KS 一键秒连与自动切音频输出、四层融合电量监控（含任务栏动态圆环数字图标）以及华为 / Bose / 索尼 / 苹果 / 三星等主流 TWS 耳机分耳电量与一键降噪控制。
 
 - <a href="https://github.com/SprintzerZz/wechat-schedule-bell">微信日程铃</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=cloudflare,js,html,css" height="20" alt="Cloudflare, JavaScript, HTML, CSS" />
