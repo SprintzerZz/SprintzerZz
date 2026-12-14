@@ -68,6 +68,9 @@
   <a href="https://github.com/SprintzerZz/BlueSnap/releases">
     <img src="https://img.shields.io/github/v/release/SprintzerZz/BlueSnap?label=Release&style=flat&logo=github" />
   </a>
+  <a href="https://sprintzerzz.github.io/BlueSnap/">
+    <img src="https://img.shields.io/badge/Website-Live-f6891f?style=flat&logo=githubpages&logoColor=white" alt="Website" />
+  </a>
   <br />基于 Rust + Tauri 2 重构的 Windows 10/11 极速蓝牙托盘快捷浮窗（约 2 MB 单文件便携版），采用 Arke 风格双栏工作区与 10 色主题强调色，支持双栈毫秒级扫描、Core Audio KS 一键秒连与自动切音频输出、四层融合蓝牙电量 + 2.4GHz USB HID 键鼠（免驱支持罗技 Lightspeed/Unifying/Bolt HID++ 2.0）电量监控与任务栏动态圆环数字图标以及华为 / Bose / 索尼 / 苹果 / 三星等主流 TWS 耳机分耳电量与一键降噪控制。
 
 - <a href="https://github.com/SprintzerZz/wechat-schedule-bell">微信日程铃</a>&nbsp;
