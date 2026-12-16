@@ -60,7 +60,7 @@
   <a href="https://github.com/SprintzerZz/Arke-DiskMap/releases">
     <img src="https://img.shields.io/github/v/release/SprintzerZz/Arke-DiskMap?label=Release&style=flat&logo=github" alt="Release" />
   </a>
-  <br />基于 Rust 和 GPUI 的 Windows 文件管理器，支持直接读取 NTFS MFT 和增量扫描，可通过矩形树图快速找出占用空间较大的文件和目录。
+  <br />基于 Windows 文件管理器 <a href="https://github.com/Koimsurai/Arke">Koimsurai/Arke</a> 0.13.1 二次开发的独立社区分支。使用 Rust 和 GPUI 新增磁盘空间分析功能，支持直接读取 NTFS MFT 和增量扫描，可通过矩形树图快速找出占用空间较大的文件和目录。
 
 - <a href="https://github.com/SprintzerZz/mireo">Mireo</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=python,fastapi,flutter,postgres,redis,docker" height="20" alt="Python, FastAPI, Flutter, PostgreSQL, Redis, Docker" />
