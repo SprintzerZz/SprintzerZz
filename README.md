@@ -55,6 +55,13 @@
 
 ### 📦 Personal Projects
 
+- <a href="https://github.com/SprintzerZz/Arke-DiskMap">Arke-DiskMap</a>&nbsp;
+  <img src="https://skillicons.dev/icons?i=rust" height="20" alt="Rust" />
+  <a href="https://github.com/SprintzerZz/Arke-DiskMap/releases">
+    <img src="https://img.shields.io/github/v/release/SprintzerZz/Arke-DiskMap?label=Release&style=flat&logo=github" alt="Release" />
+  </a>
+  <br />基于 Rust 和 GPUI 的 Windows 文件管理器，支持直接读取 NTFS MFT 和增量扫描，可通过矩形树图快速找出占用空间较大的文件和目录。
+
 - <a href="https://github.com/SprintzerZz/mireo">Mireo</a>&nbsp;
   <img src="https://skillicons.dev/icons?i=python,fastapi,flutter,postgres,redis,docker" height="20" alt="Python, FastAPI, Flutter, PostgreSQL, Redis, Docker" />
   <br />跨应用多智能体（Multi-Agent）个人助手平台，提供「端云协同版」与「手机纯离线本地版（本地接入零剪枝 Qwen4-35B-A3B 256E-Q2-PV）」双形态；基于 FastAPI + LangGraph DAG + 动态热插拔 MCP + 四层实体记忆 + SentinelGate + Flutter / Android 原生桥接构建，支持经 OAuth2 PKCE、只读 Open API 与签名 Webhook 联动 anyujia 执行四维租房合同风险核验。
