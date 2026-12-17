@@ -18,7 +18,7 @@
   </a>
 </p>
 
-<img src="./assets/daily-note.svg" alt="今日更新｜svg-png-extension 支持多图拼接，gpt-batch-manager 修复若干 bug。待开发｜chat-navigator 新项目 · ChatGPT 网页导航，anyujia 优化群聊链路，F50AxisMonitor 实现 Android + Windows 一键启动。" width="880" />
+<img src="./assets/daily-note.svg" alt="今日更新｜svg-png-extension 支持多图拼接，gpt-batch-manager 修复若干 bug。待开发｜chat-navigator 新项目 · ChatGPT 网页导航，anyujia 优化群聊链路，F50AxisMonitor 实现 Android + Windows 一键启动。" width="640" />
 
 </div>
 
