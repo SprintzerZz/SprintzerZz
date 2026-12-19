@@ -63,9 +63,9 @@
       <path d="M1 10H25M7-1V5M19-1V5"/>
       <path d="M9 17l3 3 6-6" fill="none"/>
     </g>
-    <text id="date" x="144" text-anchor="middle" y="34" font-size="21" font-weight="bold" fill="#714128">2026年12月19日</text>
+    <text id="date" x="144" text-anchor="middle" y="34" font-size="21" font-weight="bold" fill="#714128">2026年12月20日</text>
     <rect x="249" y="7" width="66" height="38" rx="11" fill="#ffdbac"/>
-    <text id="weekday" x="282" y="34" font-size="21" font-weight="bold" text-anchor="middle" fill="#91461d">周六</text>
+    <text id="weekday" x="282" y="34" font-size="21" font-weight="bold" text-anchor="middle" fill="#91461d">周日</text>
   </g>
   <!-- 更新事项 -->
   <g transform="translate(112 143)">
