@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 522" width="880" height="522" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#393446">
-  <title>今日更新</title>
+  <title>开发日报 · 12/29</title>
   <defs>
     <pattern id="lines" width="880" height="78" y="103" patternUnits="userSpaceOnUse">
       <path d="M0 1H880" stroke="#e6ddcf" stroke-width="1.5"/>
@@ -54,7 +54,7 @@
   <path d="M85 11V497" stroke="#eaa894" stroke-width="2"/>
   <rect width="72" y="20" height="480" fill="url(#rings)"/>
   <path d="M112 70Q168 64 223 70" stroke="#ffda94" stroke-width="10" stroke-linecap="round"/>
-  <text x="110" y="70" font-size="27" font-weight="bold" letter-spacing="2">今日更新</text>
+  <text x="110" y="70" font-size="27" font-weight="bold" letter-spacing="2">开发日报 · 12/29</text>
   <!-- 北京时间，由 GitHub Actions 每日更新 -->
   <g transform="translate(503 34)">
     <rect x="0" y="0" width="323" height="52" rx="16" fill="#fff0d9" stroke="#edc492" stroke-width="1.5"/>
@@ -70,15 +70,16 @@
   <!-- 更新事项 -->
   <g transform="translate(112 143)">
     <use href="#done" y="-12"/>
-    <rect x="42" y="-17" width="210" height="34" rx="10" fill="#ece6fc"/>
-    <text x="147" y="7" font-size="19" font-weight="bold" text-anchor="middle" fill="#624897">svg-png-extension</text>
-    <text x="268" y="7" font-size="21">支持多图拼接</text>
+    <rect x="42" y="-17" width="130" height="34" rx="10" fill="#ece6fc"/>
+    <text x="107" y="7" font-size="19" font-weight="bold" text-anchor="middle" fill="#624897">OpenIDEA</text>
+    <text x="188" y="7" font-size="21">补充标签切换性能实测</text>
   </g>
   <g transform="translate(112 221)">
     <use href="#done" y="-12"/>
     <rect x="42" y="-17" width="216" height="34" rx="10" fill="#e4edf8"/>
     <text x="150" y="7" font-size="19" font-weight="bold" text-anchor="middle" fill="#3d608e">gpt-batch-manager</text>
-    <text x="274" y="7" font-size="21">修复若干 bug</text>
+    <text x="274" y="-4" font-size="18">修复已删项目</text>
+    <text x="274" y="17" font-size="18">最近/星标残留</text>
   </g>
   <!-- 奶娃 -->
   <g transform="translate(687 194)" stroke="#493431" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
@@ -121,9 +122,9 @@
   </g>
   <g transform="translate(112 402)">
     <rect x="1" y="-11" width="22" height="22" rx="5" fill="none" stroke="#968ba5" stroke-width="2.5"/>
-    <rect x="42" y="-17" width="98" height="34" rx="10" fill="#e4edf8"/>
-    <text x="91" y="7" font-size="19" font-weight="bold" text-anchor="middle" fill="#3d608e">anyujia</text>
-    <text x="156" y="7" font-size="21">优化群聊链路</text>
+    <rect x="42" y="-17" width="130" height="34" rx="10" fill="#e4edf8"/>
+    <text x="107" y="7" font-size="19" font-weight="bold" text-anchor="middle" fill="#3d608e">OpenIDEA</text>
+    <text x="188" y="7" font-size="21">PR #14486 等待 CI 与评审</text>
   </g>
   <g transform="translate(112 454)">
     <rect x="1" y="-11" width="22" height="22" rx="5" fill="none" stroke="#968ba5" stroke-width="2.5"/>
